@@ -1,0 +1,242 @@
+{
+  "league": "nfl",
+  "source_player_id": "11122",
+  "outcome": "resolved",
+  "error": null,
+  "raw_response": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/athletes/11122?lang=en&region=us",
+    "id": "11122",
+    "uid": "s:20~l:28~a:11122",
+    "guid": "f1fc54b1-e16f-4350-d2f6-8679d6ed2f14",
+    "type": "football",
+    "alternateIds": {
+      "sdr": "2276480"
+    },
+    "firstName": "Matt",
+    "lastName": "Prater",
+    "fullName": "Matt Prater",
+    "displayName": "Matt Prater",
+    "shortName": "M. Prater",
+    "weight": 175.0,
+    "displayWeight": "175 lbs",
+    "height": 70.0,
+    "displayHeight": "5' 10\"",
+    "age": 42,
+    "dateOfBirth": "1984-08-10T07:00Z",
+    "debutYear": 2007,
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/11122/matt-prater",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/11122/matt-prater",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "sportscenter",
+          "app",
+          "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:11122&section=stats",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/11122/matt-prater",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/11122/matt-prater",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "sportscenter",
+          "app",
+          "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:11122&section=gamelog",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/11122/matt-prater",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "sportscenter",
+          "app",
+          "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:11122&section=news",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/11122/matt-prater",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "sportscenter",
+          "app",
+          "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:11122&section=bio",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/11122/matt-prater",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "sportscenter",
+          "app",
+          "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:11122",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Mayfield Heights",
+      "state": "OH",
+      "country": "USA"
+    },
+    "college": {
+      "$ref": "http://sports.core.api.espn.com/v2/colleges/2116?lang=en&region=us"
+    },
+    "slug": "matt-prater",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/11122.png",
+      "alt": "Matt Prater"
+    },
+    "jersey": "15",
+    "position": {
+      "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/positions/22?lang=en&region=us",
+      "id": "22",
+      "name": "Place kicker",
+      "displayName": "Place Kicker",
+      "abbreviation": "PK",
+      "leaf": true,
+      "parent": {
+        "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/positions/72?lang=en&region=us"
+      }
+    },
+    "linked": true,
+    "team": {
+      "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/2?lang=en&region=us"
+    },
+    "statistics": {
+      "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/athletes/11122/statistics?lang=en&region=us"
+    },
+    "contracts": {
+      "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/athletes/11122/contracts?lang=en&region=us"
+    },
+    "experience": {
+      "years": 19
+    },
+    "collegeAthlete": {
+      "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/athletes/135826?lang=en&region=us"
+    },
+    "active": true,
+    "status": {
+      "id": "9",
+      "name": "Free Agent",
+      "type": "free-agent",
+      "abbreviation": "FA"
+    },
+    "statisticslog": {
+      "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/athletes/11122/statisticslog?lang=en&region=us"
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "league": "nfl",
+  "source_player_id": "13232",
+  "outcome": "resolved",
+  "error": null,
+  "raw_response": {
+    "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/athletes/13232?lang=en&region=us",
+    "id": "13232",
+    "uid": "s:20~l:28~a:13232",
+    "guid": "64f45010-b2ac-8308-1ec8-22b44e2ee1ba",
+    "type": "football",
+    "alternateIds": {
+      "sdr": "2466958"
+    },
+    "firstName": "Jimmy",
+    "lastName": "Graham",
+    "fullName": "Jimmy Graham",
+    "displayName": "Jimmy Graham",
+    "shortName": "J. Graham",
+    "weight": 265.0,
+    "displayWeight": "265 lbs",
+    "height": 79.0,
+    "displayHeight": "6' 7\"",
+    "age": 39,
+    "dateOfBirth": "1986-11-24T08:00Z",
+    "debutYear": 2010,
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/13232/jimmy-graham",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/13232/jimmy-graham",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "sportscenter",
+          "app",
+          "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:13232&section=stats",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/13232/jimmy-graham",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/13232/jimmy-graham",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "sportscenter",
+          "app",
+          "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:13232&section=gamelog",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/13232/jimmy-graham",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "sportscenter",
+          "app",
+          "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:13232&section=news",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/13232/jimmy-graham",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "sportscenter",
+          "app",
+          "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:13232&section=bio",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/13232/jimmy-graham",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "sportscenter",
+          "app",
+          "athlete"
+        ],
+        "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~a:13232",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Goldsboro",
+      "state": "NC",
+      "country": "USA"
+    },
+    "college": {
+      "$ref": "http://sports.core.api.espn.com/v2/colleges/2390?lang=en&region=us"
+    },
+    "slug": "jimmy-graham",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/13232.png",
+      "alt": "Jimmy Graham"
+    },
+    "jersey": "80",
+    "position": {
+      "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/positions/7?lang=en&region=us",
+      "id": "7",
+      "name": "Tight End",
+      "displayName": "Tight End",
+      "abbreviation": "TE",
+      "leaf": true,
+      "parent": {
+        "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/positions/70?lang=en&region=us"
+      }
+    },
+    "linked": true,
+    "team": {
+      "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/teams/18?lang=en&region=us"
+    },
+    "statistics": {
+      "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/athletes/13232/statistics?lang=en&region=us"
+    },
+    "contracts": {
+      "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/athletes/13232/contracts?lang=en&region=us"
+    },
+    "experience": {
+      "years": 13
+    },
+    "collegeAthlete": {
+      "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/athletes/480882?lang=en&region=us"
+    },
+    "active": true,
+    "draft": {
+      "displayText": "Year: 2010 Round: 3 Pick: 95",
+      "round": 3,
+      "year": 2010,
+      "selection": 95,
+      "team": {
+        "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2010/teams/18?lang=en&region=us"
+      }
+    },
+    "status": {
+      "id": "9",
+      "name": "Free Agent",
+      "type": "free-agent",
+      "abbreviation": "FA"
+    },
+    "statisticslog": {
+      "$ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/athletes/13232/statisticslog?lang=en&region=us"
+    }
+  }
+}

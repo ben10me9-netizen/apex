@@ -1,0 +1,16 @@
+advanced_betting_engine.db
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+x_cookies.json
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+deploy/
+.git/
+*.zip

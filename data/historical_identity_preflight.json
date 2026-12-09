@@ -1,0 +1,17 @@
+{
+  "database_hash": "c16a9265e2f1797208e0adab2e567f177b9254ee8e3a07ee7224815cf13df9d3",
+  "integrity": "ok",
+  "foreign_key_errors": 0,
+  "row_counts": {
+    "players": 3160,
+    "roster_members": 3098,
+    "events": 6565,
+    "raw_responses": 6693,
+    "game_team_stats": 0,
+    "game_player_stats": 0,
+    "player_team_history": 0
+  },
+  "id_file": "C:\\Users\\ratha_ubxe3ch\\Desktop\\New engine\\AdvancedBettingEngine\\data\\historical_unmapped_player_ids.json",
+  "nba_ids": 100,
+  "nfl_ids": 100
+}

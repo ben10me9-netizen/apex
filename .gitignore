@@ -1,0 +1,54 @@
+# Advanced Betting Engine - GitIgnore
+# Environment variables and secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+.build/
+venv/
+env/
+.venv/
+
+# Next.js frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+frontend/*.tsbuildinfo
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+logs/*.log
+*.log
+
+# Cache files
+*.cache
+__pycache__/
+
+# Temporary or generated files
+snapshots/*.json
+processed/*.json
+historical/*.json
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.sow
+
+# API Keys - NEVER commit these!
+# .env.local
+# config/keys.yaml
+
+# MCP server configuration (if applicable)
+.mcp-settings.json
+
+# Generated documentation
+docs/generated/

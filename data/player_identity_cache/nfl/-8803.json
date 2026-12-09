@@ -1,0 +1,7 @@
+{
+  "league": "nfl",
+  "source_player_id": "-8803",
+  "outcome": "invalid",
+  "error": "Source player ID is not numeric",
+  "raw_response": null
+}

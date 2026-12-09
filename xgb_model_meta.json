@@ -1,0 +1,31 @@
+{
+  "trained_at": "2026-12-08T13:33:58.213793+00:00",
+  "data_source": "real_sqlite_historical_games",
+  "split_method": "chronological_80_20",
+  "training_samples": 4260,
+  "validation_samples": 1066,
+  "validation_accuracy_pct": 67.73,
+  "validation_brier_score": 0.214,
+  "validation_log_loss": 0.6175,
+  "feature_importances": {
+    "net_eff_diff": 0.5428,
+    "shooting_diff": 0.1558,
+    "tov_diff": 0.178,
+    "reb_diff": 0.1234,
+    "home_adv_norm": 0.0
+  },
+  "dataset_summary": {
+    "total_eligible_games": 5326,
+    "league_counts": {
+      "nfl": 933,
+      "nba": 4393
+    },
+    "date_range_utc": [
+      "2023-10-13T00:15:00Z",
+      "2026-11-23T01:30:00Z"
+    ],
+    "min_prior_games": 5,
+    "rolling_window": 20
+  },
+  "calibration": "chronological out-of-sample holdout on real NBA/NFL games"
+}

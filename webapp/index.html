@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apex Quant · Sports Intelligence Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/app.css?v=apex-v4.1">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand">
+    <span class="logo">ϟ</span>
+    <span>APEX <b>QUANT</b><small>HYBRID ENGINE 3.0</small></span>
+  </div>
+  <div class="side-label">LEAGUE</div>
+  <div id="sport-list" class="sport-list"></div>
+
+  <div class="side-nav">
+    <div class="nav-group-label">BRAIN &amp; SLATE</div>
+    <button class="nav-item" data-page="locks"><span>🔒 Lock Finder</span><em class="nav-badge">7-GATE</em></button>
+    <button class="nav-item" data-page="planner"><span>📅 Weekly Planner</span><em class="nav-badge">7-DAY</em></button>
+    <button class="nav-item active" data-page="research"><span>🎯 Today's Board</span></button>
+    <button class="nav-item" data-page="top"><span>⚡ Top Game Plays</span></button>
+    <button class="nav-item" data-page="scripts"><span>📊 Game Scripts</span></button>
+
+    <div class="nav-group-label">PROPS &amp; PARLAYS</div>
+    <button class="nav-item" data-page="props"><span>🔥 Props &amp; Parlays</span></button>
+    <button class="nav-item" data-page="all-props"><span>📋 All Props Board</span></button>
+    <button class="nav-item" data-page="ladder"><span>🪜 Player Ladder</span></button>
+    <button class="nav-item" data-page="explorer"><span>🔍 Player Explorer</span></button>
+
+    <div class="nav-group-label">LABS &amp; TRACKER</div>
+    <button class="nav-item" data-page="matchups"><span>⚔️ Matchup Sim</span></button>
+    <button class="nav-item" data-page="slip"><span>🎟️ Bet Slip</span><b id="nav-slip-count">0</b></button>
+    <button class="nav-item" data-page="performance"><span>📈 Live Tracker</span></button>
+  </div>
+
+  <div class="side-foot">
+    <div>7-Gate Context Brain</div>
+    <span>Model probabilities are statistical estimates</span>
+  </div>
+</aside>
+
+<main class="main">
+<header class="topbar pro-topbar">
+  <div class="topbar-left">
+    <div class="topbar-title-row">
+      <strong id="topbar-page-title">Today's Board</strong>
+      <span class="telemetry-pill"><b id="league-metric">NBA</b> · <span id="games-count">—</span> games · <span id="engine-status" class="good">3.0 Hybrid</span></span>
+    </div>
+    <div class="topbar-sub-row">
+      <span id="x-auth-message" class="muted">Checking X / ESPN / RSS feed…</span>
+      <button id="x-auth-test" class="link-mini-btn" type="button">Test X</button>
+    </div>
+  </div>
+  <div class="topbar-actions">
+    <div id="global-odds-pill" class="status-pill">FanDuel: checking…</div>
+    <button id="global-watch-pill" class="status-pill watch-pill hidden" type="button" title="Click to manage watched legs">🔔 0 Watched</button>
+    <button id="global-pretip-check" class="button quiet" type="button">🩺 Pre-Tip</button>
+    <button id="global-pull-lines" class="button accent-btn" type="button">⚡ Pull Lines</button>
+    <button class="status-pill slip-top-pill" type="button" onclick="openSlipDrawer()">🎟️ <b id="slip-count">0</b></button>
+    <div id="backend-status-pill" class="live-state"><i></i> LIVE</div>
+  </div>
+</header>
+
+<nav class="mobile-tabs">
+  <button class="tab" data-page="locks">Lock Finder</button>
+  <button class="tab" data-page="planner">Weekly Plan</button>
+  <button class="tab active" data-page="research">Today's Board</button>
+  <button class="tab" data-page="props">Props &amp; Parlays</button>
+  <button class="tab" data-page="all-props">All Props</button>
+  <button class="tab" data-page="top">Top Plays</button>
+  <button class="tab" data-page="matchups">Matchups</button>
+  <button class="tab" data-page="scripts">Scripts</button>
+  <button class="tab" data-page="explorer">Explorer</button>
+  <button class="tab" data-page="ladder">Ladder</button>
+  <button class="tab" data-page="slip">Slip</button>
+  <button class="tab" data-page="performance">Tracker</button>
+</nav>
+
+<section id="pretip-banner" class="pretip-banner hidden" aria-live="polite"></section>
+
+<section id="research" class="page active">
+  <div class="section-head">
+    <div><div class="eyebrow">TODAY'S BOARD</div><h2>Choose a matchup</h2></div>
+    <button class="button quiet" id="refresh-games">↻ Refresh games</button>
+  </div>
+  <div id="games" class="games-grid"><div class="empty">Loading games…</div></div>
+  <div id="analysis-panel" class="analysis-panel hidden">
+    <div class="section-head">
+      <div><div class="eyebrow">PLAYER PROJECTIONS</div><h2 id="analysis-title">Analyzed matchup</h2><p id="analysis-note" class="muted"></p></div>
+      <div id="analyze-state" class="tag">25,000 coupled simulation runs</div>
+    </div>
+    <div id="props" class="props-grid"></div>
+  </div>
+</section>
+
+<section id="planner" class="page">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">7-DAY SCHEDULE · ODDS CAPACITY · PAYOUT ROADMAP</div>
+      <h2>Weekly Odds &amp; Payout Planner</h2>
+      <p class="muted">See every upcoming game day this week across NBA, NFL, NHL &amp; NCAAB — how many legs it takes to hit your target odds (e.g., 10x), realistic hit probability, and day-by-day bankroll/rollover projections.</p>
+    </div>
+  </div>
+  <div class="tool-card">
+    <div class="control-row lock-checks" style="margin-bottom:12px">
+      <label class="check"><input class="wp-sport" type="checkbox" value="NBA" checked> NBA</label>
+      <label class="check"><input class="wp-sport" type="checkbox" value="NFL" checked> NFL</label>
+      <label class="check"><input class="wp-sport" type="checkbox" value="NHL" checked> NHL</label>
+      <label class="check"><input class="wp-sport" type="checkbox" value="CBB"> NCAAB</label>
+      <label class="check" style="margin-left:auto"><input id="wp-inc-games" type="checkbox" checked> Include Game Lines (ML / Spread / Total)</label>
+    </div>
+    <div style="margin-bottom:12px">
+      <div class="selection-head" style="margin-bottom:6px">
+        <div><span class="eyebrow">SELECT PROPOSITIONS TO INCLUDE WHEN BUILDING PARLAY</span></div>
+        <button class="button quiet" id="wp-toggle-markets" type="button">Clear all</button>
+      </div>
+      <div id="wp-market-list" class="prop-market-list"></div>
+    </div>
+    <div class="preset-bar" style="margin-bottom:12px">
+      <span class="eyebrow">LEG ODDS RANGE PRESETS (SUPPORTS DEEP ALT FLOORS DOWN TO -2000)</span>
+      <div class="preset-chips">
+        <button class="chip-btn" type="button" data-wp-preset="-1600,-600">Ultra-Safe Alt (-1600 to -600)</button>
+        <button class="chip-btn active" type="button" data-wp-preset="-900,-350">Heavy Alt Floor (-900 to -350)</button>
+        <button class="chip-btn" type="button" data-wp-preset="-450,-220">Safe Floor (-450 to -220)</button>
+        <button class="chip-btn" type="button" data-wp-preset="-300,-140">Core Lock (-300 to -140)</button>
+        <button class="chip-btn" type="button" data-wp-preset="-150,120">Main Line (-150 to +120)</button>
+      </div>
+    </div>
+    <div class="control-row">
+      <label>Day 1 Stake ($)<input id="wp-stake" class="field" type="number" value="2" min="0.5" step="1"></label>
+      <label>Target Daily Odds (Decimal)<input id="wp-target" class="field" type="number" value="10" min="1.5" max="200" step="0.5"></label>
+      <label>Picks per Good Game<input id="wp-ppg" class="field" type="number" value="3" min="1" max="6" step="1"></label>
+      <label>Min Leg Odds<input id="wp-min-odds" class="field" type="number" value="-900" min="-2500" max="400" step="50"></label>
+      <label>Max Leg Odds<input id="wp-max-odds" class="field" type="number" value="-350" min="-2500" max="400" step="50"></label>
+    </div>
+    <div class="control-row" style="margin-top:10px">
+      <label>Rollover Strategy
+        <select id="wp-mode" class="field">
+          <option value="smart_rollover" selected>Smart Rollover (Reinvest 50%, Lock 50% Profit)</option>
+          <option value="full_rollover">Full Ladder Rollover (Reinvest 100%)</option>
+          <option value="fixed">Fixed Stake Every Target Day</option>
+        </select>
+      </label>
+      <label>Reinvest % (Smart Rollover)<input id="wp-reinvest" class="field" type="number" value="50" min="10" max="100" step="10"></label>
+      <label class="check" style="align-self:end;padding-bottom:8px"><input id="wp-live-only" type="checkbox"> Live FanDuel lines only when building parlay</label>
+      <div style="display:flex;align-items:flex-end"><button id="wp-run" class="primary" type="button">Build 7-Day Roadmap</button></div>
+    </div>
+  </div>
+  <div id="wp-summary" style="margin:16px 0"></div>
+  <div id="wp-built-parlay" class="hidden" style="margin:16px 0"></div>
+  <div id="wp-output" class="output-grid"></div>
+</section>
+
+<section id="locks" class="page">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">7-GATE CONTEXT BRAIN · SYNERGY · DVP · COUPLED GAME SCRIPTS</div>
+      <h2>Lock Finder</h2>
+      <p class="muted">Evaluates teammate synergy (WITH/WITHOUT), Defense-vs-Position, H2H, rest/B2B/altitude, pace, minutes caps, NFL weather, NHL goalies, and blowout scripts across any target odds range.</p>
+    </div>
+  </div>
+  <div class="props-selection">
+    <div class="selection-head"><div><span class="eyebrow">GAME FILTER</span><h3>Select games</h3></div><button class="button quiet" id="lock-select-games" type="button">Clear all</button></div>
+    <div id="lock-game-list" class="prop-game-list"></div>
+    <div class="selection-head market-head"><div><span class="eyebrow">MARKET FILTER</span><h3>Select prop markets</h3></div><button class="button quiet" id="lock-select-markets" type="button">Clear all</button></div>
+    <div id="lock-market-list" class="prop-market-list"></div>
+  </div>
+  <div class="tool-card lock-controls">
+    <div class="preset-bar">
+      <span class="eyebrow">QUICK ODDS PRESETS</span>
+      <div class="preset-chips">
+        <button class="chip-btn" type="button" data-odds-preset="-600,-200">Safe Alt Floors (-600 to -200)</button>
+        <button class="chip-btn active" type="button" data-odds-preset="-300,-115">Core Lock Zone (-300 to -115)</button>
+        <button class="chip-btn" type="button" data-odds-preset="-135,125">Main-Line Value (-135 to +125)</button>
+        <button class="chip-btn" type="button" data-odds-preset="100,250">Plus-Money Edges (+100 to +250)</button>
+        <button class="chip-btn" type="button" data-odds-preset="-800,200">Wide Board (-800 to +200)</button>
+      </div>
+    </div>
+    <div class="control-row">
+      <label>Min odds<input id="lock-min" class="field" type="number" value="-300" step="25"></label>
+      <label>Max odds<input id="lock-max" class="field" type="number" value="-115" step="25"></label>
+      <label>Max picks<input id="lock-limit" class="field" type="number" value="15" min="1" max="40"></label>
+    </div>
+    <div class="control-row lock-checks">
+      <label class="check"><input id="lock-inc-props" type="checkbox" checked> Include Player Props</label>
+      <label class="check"><input id="lock-inc-games" type="checkbox" checked> Include Game Lines (ML / Spread / Total)</label>
+      <label class="check"><input id="lock-live-only" type="checkbox"> Live/Snapshot lines only</label>
+    </div>
+    <button class="primary" id="run-locks" type="button">Run 7-Gate Lock Brain</button>
+  </div>
+  <div id="lock-toolbar" class="filter-toolbar hidden">
+    <input id="lock-search" class="field" type="search" placeholder="Filter by player, team, or market (e.g. Wembanyama, Points, Spread)…">
+    <div class="filter-pills">
+      <button class="chip-btn active" type="button" data-lock-filter="all">All</button>
+      <button class="chip-btn" type="button" data-lock-filter="tier1">Tier 1 Locks</button>
+      <button class="chip-btn" type="button" data-lock-filter="tier2">Tier 2</button>
+      <button class="chip-btn" type="button" data-lock-filter="prop">Player Props</button>
+      <button class="chip-btn" type="button" data-lock-filter="game">Game Lines</button>
+    </div>
+    <select id="lock-sort" class="field sort-select">
+      <option value="score">Sort: Brain Score</option>
+      <option value="prob">Sort: Highest Win Prob %</option>
+      <option value="ev">Sort: Highest EV Edge %</option>
+      <option value="odds">Sort: Best Odds</option>
+    </select>
+  </div>
+  <details class="tool-card bankroll-bar collapsible-panel">
+    <summary class="bankroll-bar-head">
+      <div>
+        <span class="eyebrow">BANKROLL &amp; PORTFOLIO KELLY GUARDRAILS</span>
+        <strong style="margin-left:8px;font-size:13px">Configure Stake Sizing</strong>
+      </div>
+      <div id="bankroll-summary-pill" class="status-pill">Bankroll: $1,000 · 0.25x Kelly</div>
+    </summary>
+    <div class="control-row" style="margin-top:12px">
+      <label>Bankroll ($)<input id="bk-amount" class="field" type="number" value="1000" min="10" step="50"></label>
+      <label>Risk Profile
+        <select id="bk-profile" class="field">
+          <option value="conservative">Conservative (0.15x Kelly · 2% cap)</option>
+          <option value="balanced" selected>Balanced (0.25x Kelly · 3% cap)</option>
+          <option value="aggressive">Aggressive (0.50x Kelly · 5% cap)</option>
+          <option value="flat">Flat Units (2u / 1u / 0.5u)</option>
+        </select>
+      </label>
+      <label>Unit Size ($)<input id="bk-unit" class="field" type="number" value="20" min="1" step="5"></label>
+      <div style="display:flex;align-items:flex-end"><button id="bk-save" class="button accent-btn" type="button">Save Bankroll</button></div>
+    </div>
+  </details>
+  <div id="locks-status" class="muted" aria-live="polite" style="margin:12px 0"></div>
+  <div id="sgp-stacks-wrap" class="sgp-stacks-wrap hidden">
+    <div class="section-head"><div><div class="eyebrow">EMPIRICAL COPULA · JOINT 25K SIM</div><h3>Top Correlated SGP Stacks</h3></div></div>
+    <div id="sgp-stacks-output" class="output-grid"></div>
+  </div>
+  <div id="locks-output" class="output-grid"></div>
+</section>
+
+<section id="slip" class="page">
+  <div class="section-head"><div><div class="eyebrow">YOUR SELECTIONS · CORRELATED SGP ANALYZER</div><h2>Bet slip</h2></div><div style="display:flex;gap:8px"><button class="button accent-btn" id="sim-slip-sgp" type="button">⚡ Simulate Correlated SGP</button><button class="button quiet" id="clear-slip">Clear selections</button></div></div>
+  <div id="slip-sgp-result" class="hidden" style="margin-bottom:14px"></div>
+  <div id="slip-body"></div>
+</section>
+
+<section id="props" class="page">
+  <div class="section-head"><div><div class="eyebrow">LINES · SCREENERS · PARLAYS</div><h2>Props &amp; Parlays</h2></div></div>
+  <div id="odds-status" class="tag">Checking FanDuel snapshot…</div>
+  <div class="props-selection">
+    <div class="selection-head"><div><span class="eyebrow">GAME FILTER</span><h3>Select games</h3></div><button class="button quiet" id="select-all-prop-games" type="button">Select all</button></div>
+    <div id="prop-game-list" class="prop-game-list"><div class="empty">Loading games…</div></div>
+    <div class="selection-head market-head"><div><span class="eyebrow">MARKET FILTER</span><h3>Select markets</h3></div><button class="button quiet" id="select-all-prop-markets" type="button">Select all</button></div>
+    <div id="prop-market-list" class="prop-market-list"></div>
+  </div>
+  <div class="tool-grid">
+    <article class="tool-card"><h3>1. Pull FanDuel snapshot</h3><p class="muted">Pull live lines for the selected games.</p><label class="check"><input id="pull-threes" type="checkbox"> Include NBA 3-pointers</label><button class="primary" id="pull-lines">Pull selected game lines</button><div id="pull-result" class="muted"></div></article>
+    <article class="tool-card"><h3>2. Find props</h3><p class="muted">Screen alternate lines using the selected games and markets.</p><div class="control-row"><label>Min odds<input id="find-min" class="field" type="number" value="-1200" step="50"></label><label>Max odds<input id="find-max" class="field" type="number" value="-250" step="50"></label><label>Picks<input id="find-limit" class="field" type="number" value="15" min="1" max="30"></label></div><label class="check"><input id="find-live" type="checkbox" checked> FanDuel live/snapshot only</label><label class="check"><input id="find-blowout-shield" type="checkbox" checked> Blowout Shield — skip games with a 10.5+ point spread</label><button class="primary" id="find-props">Analyze prop candidates</button></article>
+    <article class="tool-card"><h3>3. Build parlay</h3><p class="muted">Generate a parlay from the selected games and markets.</p><div class="control-row">
+      <label>Leg selection<select id="parlay-leg-mode" class="field"><option value="auto">Auto Legs (Hit Target Odds)</option><option value="exact">Exact Leg Count</option></select></label>
+      <label>Target odds format<select id="parlay-odds-format" class="field"><option value="american">American (+150, +500)</option><option value="decimal">Decimal (2.50, 6.00)</option></select></label>
+    </div><div class="control-row">
+      <label id="parlay-american-wrap">Target American odds<input id="parlay-american" class="field" type="number" value="250" min="100" max="25000" step="50"></label>
+      <label id="parlay-decimal-wrap" class="hidden">Target decimal odds<input id="parlay-target" class="field" type="number" value="3.50" min="1.50" max="250" step=".25"></label>
+      <label id="parlay-leg-wrap" class="hidden">Exact legs<input id="parlay-legs" class="field" type="number" value="5" min="2" max="25" step="1"></label>
+      <div id="parlay-auto-wrap" class="auto-leg-badge">Auto-Sizing Legs</div>
+    </div><label class="check"><input id="parlay-blowout-shield" type="checkbox" checked> Blowout Shield — skip games with a 10.5+ point spread</label><button class="primary" id="build-parlay">Build parlay</button></article>
+  </div>
+  <div id="props-output" class="output-grid"></div>
+</section>
+
+<section id="all-props" class="page">
+  <div class="section-head"><div><div class="eyebrow">FULL SNAPSHOT · MODEL ANALYSIS</div><h2>All Props Board</h2><p class="muted">Every pulled player line in your selected price range, ranked by model edge.</p></div></div>
+  <div class="props-selection">
+    <div class="selection-head"><div><span class="eyebrow">GAME FILTER</span><h3>Select games</h3></div><button class="button quiet" id="all-prop-select-games" type="button">Clear all</button></div>
+    <div id="all-prop-game-list" class="prop-game-list"></div>
+    <div class="selection-head market-head"><div><span class="eyebrow">MARKET FILTER</span><h3>Select markets</h3></div><button class="button quiet" id="all-prop-select-markets" type="button">Clear all</button></div>
+    <div id="all-prop-market-list" class="prop-market-list"></div>
+  </div>
+  <div class="tool-card all-props-controls">
+    <div class="control-row"><label>Min odds<input id="all-props-min" class="field" type="number" value="-1650" step="50"></label><label>Max odds<input id="all-props-max" class="field" type="number" value="-400" step="50"></label><button class="primary" id="load-all-props" type="button">Analyze all selected lines</button></div>
+    <p class="muted">Uses the latest pulled FanDuel snapshot. Model edge = simulated probability minus sportsbook implied probability.</p>
+  </div>
+  <div id="all-props-status" class="muted" aria-live="polite"></div>
+  <div id="all-props-output"></div>
+</section>
+
+<section id="top" class="page"><div class="section-head"><div><div class="eyebrow">ML · SPREAD · TOTAL VALUE</div><h2>Top Game Plays</h2></div><button class="button quiet" id="refresh-top">↻ Refresh</button></div><div id="top-body"></div></section>
+<section id="matchups" class="page"><div class="section-head"><div><div class="eyebrow">25,000-RUN COUPLED MONTE CARLO LAB</div><h2>Matchups</h2></div></div><div id="matchup-controls" class="control-row"></div><div id="matchup-body"></div></section>
+<section id="scripts" class="page"><div class="section-head"><div><div class="eyebrow">BLOWOUT · COMPETITIVE · MIXED</div><h2>Game Scripts</h2></div><button class="button quiet" id="refresh-scripts">↻ Refresh</button></div><div id="scripts-body"></div></section>
+<section id="explorer" class="page"><div class="section-head"><div><div class="eyebrow">PLAYER ROLE · RECENT FORM · USAGE</div><h2>Player Explorer</h2></div></div><div id="explorer-controls" class="control-row"></div><div id="explorer-body"></div></section>
+<section id="ladder" class="page"><div class="section-head"><div><div class="eyebrow">ONE PLAYER · EVERY LINE</div><h2>Player Ladder</h2></div><button class="button quiet" id="refresh-ladder">Reload players</button></div><div class="control-row"><select id="ladder-game" class="field"></select><select id="ladder-player" class="field"></select><button class="primary" id="run-ladder">Show ladder</button></div><div id="ladder-summary" class="muted"></div><div id="ladder-body"></div></section>
+<section id="performance" class="page">
+  <div class="section-head"><div><div class="eyebrow">TRACKED RESULTS · ML CALIBRATION</div><h2>Performance &amp; Model Accuracy</h2></div><button class="button quiet" id="refresh-performance">↻ Refresh</button></div>
+  <div id="model-diagnostics-body" style="margin-bottom:18px"></div>
+  <div id="performance-body"></div>
+</section>
+
+<footer>APEX QUANT · Context Brain 2.1 <span>Projections are statistical estimates, not guarantees.</span></footer>
+</main>
+</div>
+
+<div id="toast" class="toast"></div>
+<aside id="slip-drawer" class="slip-drawer" aria-hidden="true" hidden>
+  <div class="slip-drawer-head"><div><span class="eyebrow">BET SLIP</span><strong><span id="drawer-slip-count">0</span> selections</strong></div><button id="drawer-clear-slip" class="button quiet drawer-clear-btn" type="button">Clear all</button><button id="close-slip-drawer" class="detail-close" aria-label="Close bet slip">×</button></div>
+  <div id="slip-drawer-items" class="slip-drawer-items"></div>
+  <div class="slip-drawer-foot"><div id="slip-drawer-summary" class="slip-drawer-summary"></div><p class="muted">Selections are estimates; adding them does not place a wager.</p><button id="drawer-full-slip" class="primary">Review &amp; save ticket</button></div>
+</aside>
+<button id="slip-dock" class="slip-dock" hidden>🎟 Bet slip <b id="dock-slip-count">0</b></button>
+<div id="prop-detail-modal" class="prop-detail-modal" aria-hidden="true"><div class="prop-detail-backdrop" data-close-detail></div><section class="prop-detail-drawer" role="dialog" aria-modal="true"><button class="detail-close" data-close-detail aria-label="Close">×</button><div id="prop-detail-content"></div></section></div>
+<div id="pull-picker-modal" class="prop-detail-modal" aria-hidden="true"><div class="prop-detail-backdrop" data-close-pull></div><section class="prop-detail-drawer" style="max-width:640px" role="dialog" aria-modal="true"><button class="detail-close" data-close-pull aria-label="Close">×</button><div class="eyebrow">CREDIT-SAVING FANDUEL PULL PICKER</div><h2 style="margin:4px 0 6px">Pull Only What You Need</h2><p class="muted" style="margin-bottom:14px">Select exact games and prop markets to save free Odds API credits.</p><div class="selection-head"><div><span class="eyebrow">GAMES ON SLATE</span></div><button class="button quiet" id="pp-toggle-games" type="button">Clear all</button></div><div id="pp-game-list" class="prop-game-list" style="margin:8px 0 14px"></div><div class="selection-head"><div><span class="eyebrow">MARKETS TO PULL</span></div><button class="button quiet" id="pp-toggle-markets" type="button">Clear all</button></div><div id="pp-market-list" class="prop-market-list" style="margin:8px 0 16px"></div><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span id="pp-cost-pill" class="status-pill">Estimated pull: —</span><button id="pp-confirm-pull" class="primary" type="button">⚡ Pull Selected Lines</button></div></section></div>
+<script src="/assets/app.js?v=apex-v4.1"></script>
+</body>
+</html>

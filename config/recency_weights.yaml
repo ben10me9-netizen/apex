@@ -1,0 +1,10 @@
+nba:
+  current: 0.50
+  previous: 0.30
+  two_seasons: 0.15
+  older: 0.05
+nfl:
+  current: 0.50
+  previous: 0.30
+  two_seasons: 0.15
+  older: 0.05

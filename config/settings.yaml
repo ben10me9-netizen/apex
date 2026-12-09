@@ -1,0 +1,50 @@
+# Advanced Betting Engine - Configuration Settings
+# Never commit actual API keys - use environment variables via .env
+
+# Data Collection Settings
+collection:
+  nba:
+    enable_live_scores: true
+    enable_injury_reports: true
+    enable_player_props: true
+    update_interval_minutes: 15
+  nfl:
+    enable_live_scores: true
+    enable_injury_reports: true
+    enable_player_props: true
+    update_interval_minutes: 15
+
+# Odds Settings
+odds:
+  primary_bookmakers: ["DraftKings", "FanDuel", "Pinnacle", "BetMGM"]
+  alternate_bookmakers: ["Bovada", "BetRivers", "Fanatics"]
+  include_exchanges: false
+  historical_snapshots_per_day: 24
+
+# Normalization Settings
+normalization:
+  standardize_team_names: true
+  normalize_player_names: true
+  default_missing_value: 0.0
+  preserve_precision: 2
+
+# Database Settings
+database:
+  type: "sqlite"
+  # Relative to the project root; ABE_DATABASE_PATH can override this at runtime.
+  path: "./advanced_betting_engine.db"
+  backup_interval_hours: 24
+  max_history_days: 365
+
+# Analytics Settings
+analytics:
+  min_sample_games_nba: 10
+  min_sample_games_nfl: 5
+  default_simulation_runs: 10000
+  confidence_interval: 0.95
+
+# Logging Settings
+logging:
+  level: "INFO"
+  file: "./logs/advanced_betting_engine.log"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

@@ -1,0 +1,3993 @@
+{
+  "dry_run": true,
+  "database_write_performed": false,
+  "database_path": "C:\\Users\\ratha_ubxe3ch\\Desktop\\New engine\\AdvancedBettingEngine\\advanced_betting_engine.db",
+  "cache_directory": "C:\\Users\\ratha_ubxe3ch\\Desktop\\New engine\\AdvancedBettingEngine\\data\\player_identity_cache",
+  "cache_hits": 200,
+  "by_league": {
+    "nba": {
+      "requested": 100,
+      "resolved": 100,
+      "404": 0,
+      "invalid": 0,
+      "transient_failure": 0,
+      "league_mismatch": 0,
+      "id_mismatch": 0,
+      "invalid_response": 0,
+      "existing_record_conflicts": 0,
+      "missing_metadata": 100,
+      "proposed_records": 100,
+      "details": [
+        {
+          "source_player_id": "2284101",
+          "espn_player_id": "nba:2284101",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2326307",
+          "espn_player_id": "nba:2326307",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2451037",
+          "espn_player_id": "nba:2451037",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2488826",
+          "espn_player_id": "nba:2488826",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2489663",
+          "espn_player_id": "nba:2489663",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2490089",
+          "espn_player_id": "nba:2490089",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2490620",
+          "espn_player_id": "nba:2490620",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2527963",
+          "espn_player_id": "nba:2527963",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2528588",
+          "espn_player_id": "nba:2528588",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2528693",
+          "espn_player_id": "nba:2528693",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2528779",
+          "espn_player_id": "nba:2528779",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2528794",
+          "espn_player_id": "nba:2528794",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2531367",
+          "espn_player_id": "nba:2531367",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2566769",
+          "espn_player_id": "nba:2566769",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2578239",
+          "espn_player_id": "nba:2578239",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2578240",
+          "espn_player_id": "nba:2578240",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2579258",
+          "espn_player_id": "nba:2579258",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2580782",
+          "espn_player_id": "nba:2580782",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2581190",
+          "espn_player_id": "nba:2581190",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2594922",
+          "espn_player_id": "nba:2594922",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2595209",
+          "espn_player_id": "nba:2595209",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2596107",
+          "espn_player_id": "nba:2596107",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2779",
+          "espn_player_id": "nba:2779",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2960236",
+          "espn_player_id": "nba:2960236",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2968436",
+          "espn_player_id": "nba:2968436",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2983727",
+          "espn_player_id": "nba:2983727",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2991047",
+          "espn_player_id": "nba:2991047",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2991055",
+          "espn_player_id": "nba:2991055",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2991155",
+          "espn_player_id": "nba:2991155",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2991274",
+          "espn_player_id": "nba:2991274",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2993370",
+          "espn_player_id": "nba:2993370",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2999547",
+          "espn_player_id": "nba:2999547",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3005",
+          "espn_player_id": "nba:3005",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3012",
+          "espn_player_id": "nba:3012",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3032978",
+          "espn_player_id": "nba:3032978",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3033",
+          "espn_player_id": "nba:3033",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3056245",
+          "espn_player_id": "nba:3056245",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3058254",
+          "espn_player_id": "nba:3058254",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3059307",
+          "espn_player_id": "nba:3059307",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3059310",
+          "espn_player_id": "nba:3059310",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3059358",
+          "espn_player_id": "nba:3059358",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3064230",
+          "espn_player_id": "nba:3064230",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3064447",
+          "espn_player_id": "nba:3064447",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3064559",
+          "espn_player_id": "nba:3064559",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3074213",
+          "espn_player_id": "nba:3074213",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3074748",
+          "espn_player_id": "nba:3074748",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3074752",
+          "espn_player_id": "nba:3074752",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3102528",
+          "espn_player_id": "nba:3102528",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3102532",
+          "espn_player_id": "nba:3102532",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3102533",
+          "espn_player_id": "nba:3102533",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3129932",
+          "espn_player_id": "nba:3129932",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3133601",
+          "espn_player_id": "nba:3133601",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3133838",
+          "espn_player_id": "nba:3133838",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3134932",
+          "espn_player_id": "nba:3134932",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3135047",
+          "espn_player_id": "nba:3135047",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3136485",
+          "espn_player_id": "nba:3136485",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3136491",
+          "espn_player_id": "nba:3136491",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3136776",
+          "espn_player_id": "nba:3136776",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3136779",
+          "espn_player_id": "nba:3136779",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3137259",
+          "espn_player_id": "nba:3137259",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3138161",
+          "espn_player_id": "nba:3138161",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3209",
+          "espn_player_id": "nba:3209",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3244",
+          "espn_player_id": "nba:3244",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3416",
+          "espn_player_id": "nba:3416",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3428",
+          "espn_player_id": "nba:3428",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3431",
+          "espn_player_id": "nba:3431",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3447",
+          "espn_player_id": "nba:3447",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3449",
+          "espn_player_id": "nba:3449",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3452",
+          "espn_player_id": "nba:3452",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3456",
+          "espn_player_id": "nba:3456",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3468",
+          "espn_player_id": "nba:3468",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3593",
+          "espn_player_id": "nba:3593",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3893014",
+          "espn_player_id": "nba:3893014",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3893016",
+          "espn_player_id": "nba:3893016",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3906665",
+          "espn_player_id": "nba:3906665",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3906786",
+          "espn_player_id": "nba:3906786",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3907526",
+          "espn_player_id": "nba:3907526",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3907822",
+          "espn_player_id": "nba:3907822",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3908336",
+          "espn_player_id": "nba:3908336",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3912339",
+          "espn_player_id": "nba:3912339",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3913180",
+          "espn_player_id": "nba:3913180",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3913220",
+          "espn_player_id": "nba:3913220",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3914075",
+          "espn_player_id": "nba:3914075",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3914283",
+          "espn_player_id": "nba:3914283",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3914285",
+          "espn_player_id": "nba:3914285",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3915195",
+          "espn_player_id": "nba:3915195",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3918423",
+          "espn_player_id": "nba:3918423",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3919335",
+          "espn_player_id": "nba:3919335",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3922230",
+          "espn_player_id": "nba:3922230",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3929325",
+          "espn_player_id": "nba:3929325",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3936298",
+          "espn_player_id": "nba:3936298",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3943606",
+          "espn_player_id": "nba:3943606",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3948153",
+          "espn_player_id": "nba:3948153",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3964",
+          "espn_player_id": "nba:3964",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3986",
+          "espn_player_id": "nba:3986",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "3988",
+          "espn_player_id": "nba:3988",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "4004",
+          "espn_player_id": "nba:4004",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "4011",
+          "espn_player_id": "nba:4011",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "4023",
+          "espn_player_id": "nba:4023",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "4032",
+          "espn_player_id": "nba:4032",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        }
+      ]
+    },
+    "nfl": {
+      "requested": 100,
+      "resolved": 96,
+      "404": 0,
+      "invalid": 4,
+      "transient_failure": 0,
+      "league_mismatch": 0,
+      "id_mismatch": 0,
+      "invalid_response": 0,
+      "existing_record_conflicts": 0,
+      "missing_metadata": 96,
+      "proposed_records": 96,
+      "details": [
+        {
+          "source_player_id": "-13974",
+          "espn_player_id": "nfl:-13974",
+          "outcome": "invalid",
+          "missing_metadata": [],
+          "conflict": null,
+          "error": "Source player ID is not numeric"
+        },
+        {
+          "source_player_id": "-8803",
+          "espn_player_id": "nfl:-8803",
+          "outcome": "invalid",
+          "missing_metadata": [],
+          "conflict": null,
+          "error": "Source player ID is not numeric"
+        },
+        {
+          "source_player_id": "-8804",
+          "espn_player_id": "nfl:-8804",
+          "outcome": "invalid",
+          "missing_metadata": [],
+          "conflict": null,
+          "error": "Source player ID is not numeric"
+        },
+        {
+          "source_player_id": "-8808",
+          "espn_player_id": "nfl:-8808",
+          "outcome": "invalid",
+          "missing_metadata": [],
+          "conflict": null,
+          "error": "Source player ID is not numeric"
+        },
+        {
+          "source_player_id": "10621",
+          "espn_player_id": "nfl:10621",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "11122",
+          "espn_player_id": "nfl:11122",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "11260",
+          "espn_player_id": "nfl:11260",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "11387",
+          "espn_player_id": "nfl:11387",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "12460",
+          "espn_player_id": "nfl:12460",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "12477",
+          "espn_player_id": "nfl:12477",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "13232",
+          "espn_player_id": "nfl:13232",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "13239",
+          "espn_player_id": "nfl:13239",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "13245",
+          "espn_player_id": "nfl:13245",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "13254",
+          "espn_player_id": "nfl:13254",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "13493",
+          "espn_player_id": "nfl:13493",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "13980",
+          "espn_player_id": "nfl:13980",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "13987",
+          "espn_player_id": "nfl:13987",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "14048",
+          "espn_player_id": "nfl:14048",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "14053",
+          "espn_player_id": "nfl:14053",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "14185",
+          "espn_player_id": "nfl:14185",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "14876",
+          "espn_player_id": "nfl:14876",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "14881",
+          "espn_player_id": "nfl:14881",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "14941",
+          "espn_player_id": "nfl:14941",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "14942",
+          "espn_player_id": "nfl:14942",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "14979",
+          "espn_player_id": "nfl:14979",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "14985",
+          "espn_player_id": "nfl:14985",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "14993",
+          "espn_player_id": "nfl:14993",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15072",
+          "espn_player_id": "nfl:15072",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15089",
+          "espn_player_id": "nfl:15089",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15153",
+          "espn_player_id": "nfl:15153",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15222",
+          "espn_player_id": "nfl:15222",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15235",
+          "espn_player_id": "nfl:15235",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15379",
+          "espn_player_id": "nfl:15379",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15478",
+          "espn_player_id": "nfl:15478",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15795",
+          "espn_player_id": "nfl:15795",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15797",
+          "espn_player_id": "nfl:15797",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15807",
+          "espn_player_id": "nfl:15807",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15839",
+          "espn_player_id": "nfl:15839",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15841",
+          "espn_player_id": "nfl:15841",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15851",
+          "espn_player_id": "nfl:15851",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15863",
+          "espn_player_id": "nfl:15863",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15880",
+          "espn_player_id": "nfl:15880",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15920",
+          "espn_player_id": "nfl:15920",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15960",
+          "espn_player_id": "nfl:15960",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15965",
+          "espn_player_id": "nfl:15965",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "15979",
+          "espn_player_id": "nfl:15979",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16019",
+          "espn_player_id": "nfl:16019",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16241",
+          "espn_player_id": "nfl:16241",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16377",
+          "espn_player_id": "nfl:16377",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16460",
+          "espn_player_id": "nfl:16460",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16486",
+          "espn_player_id": "nfl:16486",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16717",
+          "espn_player_id": "nfl:16717",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16719",
+          "espn_player_id": "nfl:16719",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16720",
+          "espn_player_id": "nfl:16720",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16728",
+          "espn_player_id": "nfl:16728",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16731",
+          "espn_player_id": "nfl:16731",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16757",
+          "espn_player_id": "nfl:16757",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16760",
+          "espn_player_id": "nfl:16760",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16782",
+          "espn_player_id": "nfl:16782",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16799",
+          "espn_player_id": "nfl:16799",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16813",
+          "espn_player_id": "nfl:16813",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16831",
+          "espn_player_id": "nfl:16831",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "16967",
+          "espn_player_id": "nfl:16967",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "17068",
+          "espn_player_id": "nfl:17068",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "17258",
+          "espn_player_id": "nfl:17258",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "17315",
+          "espn_player_id": "nfl:17315",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "17359",
+          "espn_player_id": "nfl:17359",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "17404",
+          "espn_player_id": "nfl:17404",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "17447",
+          "espn_player_id": "nfl:17447",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "17474",
+          "espn_player_id": "nfl:17474",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "17487",
+          "espn_player_id": "nfl:17487",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2317118",
+          "espn_player_id": "nfl:2317118",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2468609",
+          "espn_player_id": "nfl:2468609",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2508256",
+          "espn_player_id": "nfl:2508256",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2512504",
+          "espn_player_id": "nfl:2512504",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2514206",
+          "espn_player_id": "nfl:2514206",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2514270",
+          "espn_player_id": "nfl:2514270",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2519038",
+          "espn_player_id": "nfl:2519038",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2525933",
+          "espn_player_id": "nfl:2525933",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2566034",
+          "espn_player_id": "nfl:2566034",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2572841",
+          "espn_player_id": "nfl:2572841",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2574576",
+          "espn_player_id": "nfl:2574576",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2574582",
+          "espn_player_id": "nfl:2574582",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2574808",
+          "espn_player_id": "nfl:2574808",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2575606",
+          "espn_player_id": "nfl:2575606",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2576242",
+          "espn_player_id": "nfl:2576242",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2576414",
+          "espn_player_id": "nfl:2576414",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2576434",
+          "espn_player_id": "nfl:2576434",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2576508",
+          "espn_player_id": "nfl:2576508",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2576623",
+          "espn_player_id": "nfl:2576623",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2576716",
+          "espn_player_id": "nfl:2576716",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2577078",
+          "espn_player_id": "nfl:2577078",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2577134",
+          "espn_player_id": "nfl:2577134",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2577327",
+          "espn_player_id": "nfl:2577327",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2577446",
+          "espn_player_id": "nfl:2577446",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2577466",
+          "espn_player_id": "nfl:2577466",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2577553",
+          "espn_player_id": "nfl:2577553",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2577637",
+          "espn_player_id": "nfl:2577637",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2578378",
+          "espn_player_id": "nfl:2578378",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        },
+        {
+          "source_player_id": "2579840",
+          "espn_player_id": "nfl:2579840",
+          "outcome": "resolved",
+          "missing_metadata": [
+            "college"
+          ],
+          "conflict": null,
+          "error": null
+        }
+      ]
+    }
+  },
+  "proposed_player_records": [
+    {
+      "espn_player_id": "nba:2284101",
+      "sport_key": "nba",
+      "player_name": "Justin Holiday",
+      "primary_position": "F",
+      "status": "Active",
+      "guid": "83420c02-0109-914a-7f11-6ec5cecf426b",
+      "birth_date": "1989-04-05T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2326307",
+      "sport_key": "nba",
+      "player_name": "Seth Curry",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "3f599388-2fb2-3f8c-8f8b-a0ec58fd65d2",
+      "birth_date": "1990-08-23T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2451037",
+      "sport_key": "nba",
+      "player_name": "Daniel Theis",
+      "primary_position": "C",
+      "status": "Free Agent",
+      "guid": "ce75206c-087f-83ac-e6f9-a8e3efbd9671",
+      "birth_date": "1992-04-04T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2488826",
+      "sport_key": "nba",
+      "player_name": "Rodney McGruder",
+      "primary_position": "G",
+      "status": "Inactive",
+      "guid": "1b4ce6f3-b90e-0278-faca-bfa0eaa58f3d",
+      "birth_date": "1991-07-29T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2489663",
+      "sport_key": "nba",
+      "player_name": "Kelly Olynyk",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "9cfc539e-c2ed-ba99-1e28-ae92154bf09b",
+      "birth_date": "1991-04-19T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2490089",
+      "sport_key": "nba",
+      "player_name": "Mike Muscala",
+      "primary_position": "C",
+      "status": "Inactive",
+      "guid": "a288cccb-5f3e-e54e-a843-741c1a17e3ad",
+      "birth_date": "1991-07-01T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2490620",
+      "sport_key": "nba",
+      "player_name": "Robert Covington",
+      "primary_position": "PF",
+      "status": "Free Agent",
+      "guid": "969cb082-ed9d-6eb2-cc9c-a8cdea54b5a9",
+      "birth_date": "1990-12-14T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2527963",
+      "sport_key": "nba",
+      "player_name": "Victor Oladipo",
+      "primary_position": "SG",
+      "status": "Inactive",
+      "guid": "c3988070-55ca-f4c7-989f-435301d61d59",
+      "birth_date": "1992-05-04T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2528588",
+      "sport_key": "nba",
+      "player_name": "Doug McDermott",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "a0c3d735-4847-2320-d111-5b2d023b4bed",
+      "birth_date": "1992-01-03T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2528693",
+      "sport_key": "nba",
+      "player_name": "Torrey Craig",
+      "primary_position": "SF",
+      "status": "Free Agent",
+      "guid": "91a15f7d-0a24-cb15-0c4b-0bb2ca44b791",
+      "birth_date": "1990-12-19T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2528779",
+      "sport_key": "nba",
+      "player_name": "Reggie Bullock Jr.",
+      "primary_position": "SF",
+      "status": "Free Agent",
+      "guid": "aa25f4ed-7be0-dd09-ba28-59aaa11c7a95",
+      "birth_date": "1991-03-16T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2528794",
+      "sport_key": "nba",
+      "player_name": "Joe Harris",
+      "primary_position": "SF",
+      "status": "Free Agent",
+      "guid": "654e7525-3cf0-8d29-5395-1254860ee186",
+      "birth_date": "1991-09-06T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2531367",
+      "sport_key": "nba",
+      "player_name": "Dwight Powell",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "c18853c2-6b2f-5060-a870-8eb770b4b881",
+      "birth_date": "1991-07-20T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2566769",
+      "sport_key": "nba",
+      "player_name": "Malcolm Brogdon",
+      "primary_position": "G",
+      "status": "Inactive",
+      "guid": "db29ba54-f3bd-2b6a-ebae-be0633291ab0",
+      "birth_date": "1992-12-11T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2578239",
+      "sport_key": "nba",
+      "player_name": "Pat Connaughton",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "d87adcb4-8736-4ba7-a188-250127546a89",
+      "birth_date": "1993-01-06T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2578240",
+      "sport_key": "nba",
+      "player_name": "Khem Birch",
+      "primary_position": "C",
+      "status": "Inactive",
+      "guid": "43829a29-a656-034b-3ade-785ff6d2e87e",
+      "birth_date": "1992-09-28T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2579258",
+      "sport_key": "nba",
+      "player_name": "Cody Zeller",
+      "primary_position": "C",
+      "status": "Free Agent",
+      "guid": "5456b3d0-7ec6-21dd-c669-2f79179b3861",
+      "birth_date": "1992-10-05T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2580782",
+      "sport_key": "nba",
+      "player_name": "Spencer Dinwiddie",
+      "primary_position": "PG",
+      "status": "Free Agent",
+      "guid": "d161d7b2-bf15-4c50-b638-0c8d8754efe4",
+      "birth_date": "1993-04-06T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2581190",
+      "sport_key": "nba",
+      "player_name": "Josh Richardson",
+      "primary_position": "SG",
+      "status": "Free Agent",
+      "guid": "7b8ee798-f436-b91d-fdb7-72f261ead3b1",
+      "birth_date": "1993-09-15T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2594922",
+      "sport_key": "nba",
+      "player_name": "Otto Porter Jr.",
+      "primary_position": "SF",
+      "status": "Free Agent",
+      "guid": "77f9a56f-7cf0-82f7-739e-9fe3d16e99b3",
+      "birth_date": "1993-06-03T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2595209",
+      "sport_key": "nba",
+      "player_name": "Damion Lee",
+      "primary_position": "SG",
+      "status": "Free Agent",
+      "guid": "41fafb6d-47a6-6d8f-79f9-4161918541a4",
+      "birth_date": "1992-10-21T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2596107",
+      "sport_key": "nba",
+      "player_name": "Alex Len",
+      "primary_position": "C",
+      "status": "Free Agent",
+      "guid": "56df8855-ab0a-659a-eed2-ccb77a2b77f7",
+      "birth_date": "1993-06-16T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2779",
+      "sport_key": "nba",
+      "player_name": "Chris Paul",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "63c7648a-60ba-c799-d355-f7f1d43f3a55",
+      "birth_date": "1985-05-06T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2960236",
+      "sport_key": "nba",
+      "player_name": "Maxi Kleber",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "d06ad722-26ff-5865-1433-061e2e6fbb32",
+      "birth_date": "1992-01-29T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2968436",
+      "sport_key": "nba",
+      "player_name": "Joe Ingles",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "110a16d5-0535-c1e0-1e1e-fc9a7a080732",
+      "birth_date": "1987-10-02T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2983727",
+      "sport_key": "nba",
+      "player_name": "RJ Hunter",
+      "primary_position": "G",
+      "status": "Inactive",
+      "guid": "3fb10624-bda9-f302-7ebb-66de69a4a532",
+      "birth_date": "1993-10-24T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2991047",
+      "sport_key": "nba",
+      "player_name": "Ryan Arcidiacono",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "94e5307f-37c4-541f-3491-eef33255c48c",
+      "birth_date": "1994-03-26T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2991055",
+      "sport_key": "nba",
+      "player_name": "Montrezl Harrell",
+      "primary_position": "C",
+      "status": "Inactive",
+      "guid": "37502d0d-04f2-eb8f-a0b4-266731adf5df",
+      "birth_date": "1994-01-26T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2991155",
+      "sport_key": "nba",
+      "player_name": "Danuel House Jr.",
+      "primary_position": "SF",
+      "status": "Free Agent",
+      "guid": "f11f4f3e-a599-0569-3d6c-1833071a040d",
+      "birth_date": "1993-06-07T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2991274",
+      "sport_key": "nba",
+      "player_name": "Shaquille Harrison",
+      "primary_position": "G",
+      "status": "Inactive",
+      "guid": "586e47d5-77d4-8fcc-96c7-9f32b62dffb0",
+      "birth_date": "1993-10-06T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2993370",
+      "sport_key": "nba",
+      "player_name": "Richaun Holmes",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "a98f1dec-06a1-b68a-4ea3-7d59f7f78e62",
+      "birth_date": "1993-10-15T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:2999547",
+      "sport_key": "nba",
+      "player_name": "Gary Harris",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "80977674-266a-5c4a-16a5-f7efe9961fe0",
+      "birth_date": "1994-09-14T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3005",
+      "sport_key": "nba",
+      "player_name": "Rudy Gay",
+      "primary_position": "SF",
+      "status": "Inactive",
+      "guid": "e9cee435-43dd-5ec7-cbbf-f56089958daf",
+      "birth_date": "1986-08-17T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3012",
+      "sport_key": "nba",
+      "player_name": "Kyle Lowry",
+      "primary_position": "G",
+      "status": "Inactive",
+      "guid": "f4767522-2a75-d36e-0214-eeb7a489af0e",
+      "birth_date": "1986-03-25T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3032978",
+      "sport_key": "nba",
+      "player_name": "Dario Saric",
+      "primary_position": "F",
+      "status": "Inactive",
+      "guid": "ec510d5f-3cb7-033b-ef46-6f3f331f0710",
+      "birth_date": "1994-04-08T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3033",
+      "sport_key": "nba",
+      "player_name": "P.J. Tucker",
+      "primary_position": "PF",
+      "status": "Free Agent",
+      "guid": "c3b24ed0-5c11-ee4e-0d98-c1c49e1825e9",
+      "birth_date": "1985-05-05T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3056245",
+      "sport_key": "nba",
+      "player_name": "Malcolm Hill",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "e2148db6-e6c9-0ace-da28-46cf77eefff1",
+      "birth_date": "1995-10-26T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3058254",
+      "sport_key": "nba",
+      "player_name": "Christian Wood",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "4761286a-feb8-2ea2-d371-dbf677ddf5eb",
+      "birth_date": "1995-09-27T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3059307",
+      "sport_key": "nba",
+      "player_name": "Ish Wainright",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "2818174f-60b9-996e-262c-1ec98a7bddff",
+      "birth_date": "1994-09-12T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3059310",
+      "sport_key": "nba",
+      "player_name": "Monte Morris",
+      "primary_position": "PG",
+      "status": "Free Agent",
+      "guid": "5f7ea6e5-937e-1ab0-07f3-f00cd895ee12",
+      "birth_date": "1995-06-27T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3059358",
+      "sport_key": "nba",
+      "player_name": "Deonte Burton",
+      "primary_position": "F",
+      "status": "Active",
+      "guid": "e260d39f-6e54-7228-5f5f-968d767460eb",
+      "birth_date": "1994-01-31T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3064230",
+      "sport_key": "nba",
+      "player_name": "Cameron Payne",
+      "primary_position": "PG",
+      "status": "Free Agent",
+      "guid": "973fd440-1804-fd3b-a70b-7a5be2996764",
+      "birth_date": "1994-08-08T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3064447",
+      "sport_key": "nba",
+      "player_name": "Delon Wright",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "e2af91fa-9c9a-e951-e887-434ac068187b",
+      "birth_date": "1992-04-26T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3064559",
+      "sport_key": "nba",
+      "player_name": "Damian Jones",
+      "primary_position": "C",
+      "status": "Free Agent",
+      "guid": "56efcebd-5649-df81-b458-4d4a7ef2f59b",
+      "birth_date": "1995-06-30T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3074213",
+      "sport_key": "nba",
+      "player_name": "Omer Yurtseven",
+      "primary_position": "C",
+      "status": "Free Agent",
+      "guid": "f237b8ca-fde6-0e46-2c9d-c3176107a47b",
+      "birth_date": "1998-06-19T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3074748",
+      "sport_key": "nba",
+      "player_name": "Amida Brimah",
+      "primary_position": "C",
+      "status": "Inactive",
+      "guid": "4687e227-2361-9d83-fd0a-4ad4b17a232e",
+      "birth_date": "1994-02-11T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3074752",
+      "sport_key": "nba",
+      "player_name": "Terry Rozier",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "639066f0-013b-1e66-9f75-58454a8c43f2",
+      "birth_date": "1994-03-17T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3102528",
+      "sport_key": "nba",
+      "player_name": "Dante Exum",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "57104556-fd32-d3fb-a0c0-6aac09f6d133",
+      "birth_date": "1995-07-13T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3102532",
+      "sport_key": "nba",
+      "player_name": "Vasilije Micic",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "56ea0e73-183f-d714-e6e2-3469ae9cf76e",
+      "birth_date": "1994-01-13T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3102533",
+      "sport_key": "nba",
+      "player_name": "Thanasis Antetokounmpo",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "3218b3ee-c26c-9963-60e1-65a95d366853",
+      "birth_date": "1992-07-18T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3129932",
+      "sport_key": "nba",
+      "player_name": "Xavier Cooks",
+      "primary_position": "G",
+      "status": "Inactive",
+      "guid": "183c2748-a106-9658-7172-1390531e4ef2",
+      "birth_date": "1995-08-19T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3133601",
+      "sport_key": "nba",
+      "player_name": "Devonte' Graham",
+      "primary_position": "PG",
+      "status": "Free Agent",
+      "guid": "7f4f49f4-016c-4c1a-7730-7282c3454d92",
+      "birth_date": "1995-02-22T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3133838",
+      "sport_key": "nba",
+      "player_name": "Yuta Watanabe",
+      "primary_position": "SF",
+      "status": "Free Agent",
+      "guid": "7919bc9c-2a39-dd2c-41fc-f7d4ef8567fe",
+      "birth_date": "1994-10-13T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3134932",
+      "sport_key": "nba",
+      "player_name": "John Konchar",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "d4c8df92-1ba0-32dc-7329-fd611c2cd134",
+      "birth_date": "1996-03-22T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3135047",
+      "sport_key": "nba",
+      "player_name": "Justise Winslow",
+      "primary_position": "PF",
+      "status": "Inactive",
+      "guid": "7ff99129-38d4-25a0-3f62-1ecc21ac00b4",
+      "birth_date": "1996-03-26T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3136485",
+      "sport_key": "nba",
+      "player_name": "Edmond Sumner",
+      "primary_position": "PG",
+      "status": "Inactive",
+      "guid": "1c24a71c-12d5-7354-ba17-a5001e496258",
+      "birth_date": "1995-12-31T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3136491",
+      "sport_key": "nba",
+      "player_name": "D.J. Wilson",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "74207f24-b038-2e84-6364-3d4fbac1b94e",
+      "birth_date": "1996-02-19T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3136776",
+      "sport_key": "nba",
+      "player_name": "D'Angelo Russell",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "155978bc-3f36-925f-c5b2-b0f15c5a2a13",
+      "birth_date": "1996-02-23T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3136779",
+      "sport_key": "nba",
+      "player_name": "Keita Bates-Diop",
+      "primary_position": "SF",
+      "status": "Free Agent",
+      "guid": "d6ede5bb-6249-23e8-ce55-9564cfaccac0",
+      "birth_date": "1996-01-23T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3137259",
+      "sport_key": "nba",
+      "player_name": "Gabe Vincent",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "82247bd5-fd40-3926-f54f-af0cc016aa37",
+      "birth_date": "1996-06-14T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3138161",
+      "sport_key": "nba",
+      "player_name": "Cody Martin",
+      "primary_position": "SF",
+      "status": "Inactive",
+      "guid": "28067c7c-3d81-7f8a-8924-fb5ee35c1f34",
+      "birth_date": "1995-09-28T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3209",
+      "sport_key": "nba",
+      "player_name": "Jeff Green",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "be3d61b0-85b4-0c0b-af38-8002721290b9",
+      "birth_date": "1986-08-28T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3244",
+      "sport_key": "nba",
+      "player_name": "Thaddeus Young",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "2f6738bf-1317-16a4-9fb2-44464533ef77",
+      "birth_date": "1988-06-21T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3416",
+      "sport_key": "nba",
+      "player_name": "Nicolas Batum",
+      "primary_position": "F",
+      "status": "Inactive",
+      "guid": "e83378ef-622a-a884-12bb-86482f9a84d2",
+      "birth_date": "1988-12-14T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3428",
+      "sport_key": "nba",
+      "player_name": "Danilo Gallinari",
+      "primary_position": "PF",
+      "status": "Free Agent",
+      "guid": "fe07bfed-3cf3-5143-1057-d0b211220b4c",
+      "birth_date": "1988-08-08T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3431",
+      "sport_key": "nba",
+      "player_name": "Eric Gordon",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "97c558f7-88e5-ac87-47dd-1c978cf29134",
+      "birth_date": "1988-12-25T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3447",
+      "sport_key": "nba",
+      "player_name": "Robin Lopez",
+      "primary_position": "C",
+      "status": "Free Agent",
+      "guid": "e42d2974-3d0f-4d62-b872-ce6f536f237a",
+      "birth_date": "1988-04-01T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3449",
+      "sport_key": "nba",
+      "player_name": "Kevin Love",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "802592a4-e446-6d2c-7ca0-4d4f1e21424b",
+      "birth_date": "1988-09-07T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3452",
+      "sport_key": "nba",
+      "player_name": "JaVale McGee",
+      "primary_position": "C",
+      "status": "Free Agent",
+      "guid": "98d52496-d7a1-9d8d-d9a8-bbd1fc5e362d",
+      "birth_date": "1988-01-19T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3456",
+      "sport_key": "nba",
+      "player_name": "Derrick Rose",
+      "primary_position": "PG",
+      "status": "Free Agent",
+      "guid": "c5594432-c72b-e14d-ceab-0caadd6fe342",
+      "birth_date": "1988-10-04T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3468",
+      "sport_key": "nba",
+      "player_name": "Russell Westbrook",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "e849e50f-b1b7-4256-1de2-ca49862e218d",
+      "birth_date": "1988-11-12T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3593",
+      "sport_key": "nba",
+      "player_name": "Bojan Bogdanovic",
+      "primary_position": "SF",
+      "status": "Free Agent",
+      "guid": "b5bd6896-a98e-fac1-165e-32596f78e8ff",
+      "birth_date": "1989-04-18T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3893014",
+      "sport_key": "nba",
+      "player_name": "Sasha Vezenkov",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "4335520b-c0ab-861c-5bc5-34b43f54e16c",
+      "birth_date": "1995-08-06T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3893016",
+      "sport_key": "nba",
+      "player_name": "Cedi Osman",
+      "primary_position": "SF",
+      "status": "Free Agent",
+      "guid": "be713808-6baf-a64b-5818-706e688bbd9f",
+      "birth_date": "1995-04-08T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3906665",
+      "sport_key": "nba",
+      "player_name": "Brandon Clarke",
+      "primary_position": "F",
+      "status": "Inactive",
+      "guid": "ac9aa77d-dbe6-3064-8bef-208071246a63",
+      "birth_date": "1996-09-19T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3906786",
+      "sport_key": "nba",
+      "player_name": "Dylan Windler",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "0e43f8d4-79f0-3cfe-65c3-c7629b9a7f96",
+      "birth_date": "1996-09-22T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3907526",
+      "sport_key": "nba",
+      "player_name": "Chance Comanche",
+      "primary_position": "C",
+      "status": "Inactive",
+      "guid": "a89e4c33-ab21-531b-cfed-77c460818618",
+      "birth_date": "1996-04-14T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3907822",
+      "sport_key": "nba",
+      "player_name": "Malik Beasley",
+      "primary_position": "SG",
+      "status": "Free Agent",
+      "guid": "4e963496-bb60-2e6e-6db0-b0b2da819023",
+      "birth_date": "1996-11-26T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3908336",
+      "sport_key": "nba",
+      "player_name": "Matt Ryan",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "1cc474c0-0ca6-6e36-82c5-b281abcb013d",
+      "birth_date": "1997-04-17T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3912339",
+      "sport_key": "nba",
+      "player_name": "Kaiser Gates",
+      "primary_position": "F",
+      "status": "Inactive",
+      "guid": "00c11b0f-2ca3-af8a-fac0-12ade899cf7d",
+      "birth_date": "1996-11-08T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3913180",
+      "sport_key": "nba",
+      "player_name": "Garrison Mathews",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "fdeab179-8e3a-6206-a336-412ef2916015",
+      "birth_date": "1996-10-24T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3913220",
+      "sport_key": "nba",
+      "player_name": "DaQuan Jeffries",
+      "primary_position": "G",
+      "status": "Inactive",
+      "guid": "7dd2d924-841d-8411-b7e1-359bdbb3f310",
+      "birth_date": "1997-08-30T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3914075",
+      "sport_key": "nba",
+      "player_name": "Xavier Moon",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "b1aac10c-e887-ae1b-97b0-e199b6c19cee",
+      "birth_date": "1995-01-02T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3914283",
+      "sport_key": "nba",
+      "player_name": "Chimezie Metu",
+      "primary_position": "PF",
+      "status": "Free Agent",
+      "guid": "2ec16e8d-1105-9254-1e1c-527dba298b5e",
+      "birth_date": "1997-03-22T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3914285",
+      "sport_key": "nba",
+      "player_name": "Drew Eubanks",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "8bde6690-61ad-5afc-76fa-469e5df59ec8",
+      "birth_date": "1997-02-01T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3915195",
+      "sport_key": "nba",
+      "player_name": "Shake Milton",
+      "primary_position": "SG",
+      "status": "Inactive",
+      "guid": "6575a351-3a38-c256-f17d-4f2aa62ad2ce",
+      "birth_date": "1996-09-26T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3918423",
+      "sport_key": "nba",
+      "player_name": "Admiral Schofield",
+      "primary_position": "SF",
+      "status": "Free Agent",
+      "guid": "5be403cf-4a4d-65e9-06e2-41f6ef132007",
+      "birth_date": "1997-03-30T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3919335",
+      "sport_key": "nba",
+      "player_name": "Cheick Diallo",
+      "primary_position": "F",
+      "status": "Inactive",
+      "guid": "380c5a1a-5160-c658-66d2-f1134b7841ad",
+      "birth_date": "1996-09-13T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3922230",
+      "sport_key": "nba",
+      "player_name": "Aaron Holiday",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "83305275-d4da-dbb2-ee85-003cba53cd23",
+      "birth_date": "1996-09-30T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3929325",
+      "sport_key": "nba",
+      "player_name": "Furkan Korkmaz",
+      "primary_position": "SG",
+      "status": "Free Agent",
+      "guid": "ead1819b-6819-1f7a-f43a-3122e5e15fad",
+      "birth_date": "1997-07-24T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3936298",
+      "sport_key": "nba",
+      "player_name": "Mychal Mulder",
+      "primary_position": "G",
+      "status": "Inactive",
+      "guid": "f5a46c48-9e9a-ee6a-1a74-f67f9494132f",
+      "birth_date": "1994-06-12T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3943606",
+      "sport_key": "nba",
+      "player_name": "Jerome Robinson",
+      "primary_position": "SG",
+      "status": "Free Agent",
+      "guid": "6fd43d25-7531-8ff1-6670-94c84ec78f3c",
+      "birth_date": "1997-02-22T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3948153",
+      "sport_key": "nba",
+      "player_name": "Chris Boucher",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "843d6489-a236-c54a-38db-617c74ded459",
+      "birth_date": "1993-01-11T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3964",
+      "sport_key": "nba",
+      "player_name": "Patrick Beverley",
+      "primary_position": "PG",
+      "status": "Free Agent",
+      "guid": "1ab8ad1b-6dbf-fffc-f2a7-270e7e0a3df4",
+      "birth_date": "1988-07-12T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3986",
+      "sport_key": "nba",
+      "player_name": "Taj Gibson",
+      "primary_position": "F",
+      "status": "Free Agent",
+      "guid": "10759c57-e920-b75a-bcb9-43f9ec99c4dc",
+      "birth_date": "1985-06-24T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:3988",
+      "sport_key": "nba",
+      "player_name": "Danny Green",
+      "primary_position": "F",
+      "status": "Inactive",
+      "guid": "e5cf89d4-3b87-d7b8-dd64-f38e63824016",
+      "birth_date": "1987-06-22T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:4004",
+      "sport_key": "nba",
+      "player_name": "Patty Mills",
+      "primary_position": "PG",
+      "status": "Inactive",
+      "guid": "493a55f7-fcba-acc2-ce8b-93994e57fade",
+      "birth_date": "1988-08-11T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:4011",
+      "sport_key": "nba",
+      "player_name": "Ricky Rubio",
+      "primary_position": "PG",
+      "status": "Inactive",
+      "guid": "0256cef5-f8a7-6e8a-7c1f-0400129dd4dd",
+      "birth_date": "1990-10-21T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:4023",
+      "sport_key": "nba",
+      "player_name": "Garrett Temple",
+      "primary_position": "G",
+      "status": "Inactive",
+      "guid": "4db0d5c9-fcda-0326-9e73-1d0b3b409658",
+      "birth_date": "1986-05-08T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nba:4032",
+      "sport_key": "nba",
+      "player_name": "Wesley Matthews",
+      "primary_position": "SG",
+      "status": "Free Agent",
+      "guid": "df1a0c3c-2479-209a-1cdb-e19ca2cee202",
+      "birth_date": "1986-10-14T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:10621",
+      "sport_key": "nfl",
+      "player_name": "Nick Folk",
+      "primary_position": "PK",
+      "status": "Free Agent",
+      "guid": "67ed31e6-dcac-19ba-0e1e-54a343bea611",
+      "birth_date": "1984-11-05T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:11122",
+      "sport_key": "nfl",
+      "player_name": "Matt Prater",
+      "primary_position": "PK",
+      "status": "Free Agent",
+      "guid": "f1fc54b1-e16f-4350-d2f6-8679d6ed2f14",
+      "birth_date": "1984-08-10T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:11260",
+      "sport_key": "nfl",
+      "player_name": "Duane Brown",
+      "primary_position": "OT",
+      "status": "Free Agent",
+      "guid": "2f3fcd13-c83f-5204-14ab-31ecaa5d94aa",
+      "birth_date": "1985-08-30T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:11387",
+      "sport_key": "nfl",
+      "player_name": "Matthew Slater",
+      "primary_position": "WR",
+      "status": "Inactive",
+      "guid": "b5624332-1687-c42f-b726-09ff8e5efa32",
+      "birth_date": "1985-09-09T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:12460",
+      "sport_key": "nfl",
+      "player_name": "Graham Gano",
+      "primary_position": "PK",
+      "status": "Free Agent",
+      "guid": "4fd13cc4-8ca4-641a-365e-b5817a2886a6",
+      "birth_date": "1987-04-09T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:12477",
+      "sport_key": "nfl",
+      "player_name": "Brian Hoyer",
+      "primary_position": "QB",
+      "status": "Active",
+      "guid": "50d1f22b-6d2e-4128-8a25-310f927c1565",
+      "birth_date": "1985-10-13T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:13232",
+      "sport_key": "nfl",
+      "player_name": "Jimmy Graham",
+      "primary_position": "TE",
+      "status": "Free Agent",
+      "guid": "64f45010-b2ac-8308-1ec8-22b44e2ee1ba",
+      "birth_date": "1986-11-24T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:13239",
+      "sport_key": "nfl",
+      "player_name": "Brandon Graham",
+      "primary_position": "DE",
+      "status": "Free Agent",
+      "guid": "5a7b8433-2467-67bb-e590-bb6bf4415958",
+      "birth_date": "1988-04-03T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:13245",
+      "sport_key": "nfl",
+      "player_name": "Jerry Hughes",
+      "primary_position": "DE",
+      "status": "Free Agent",
+      "guid": "b06c5f07-ec2d-73fe-6ae3-296010adc76b",
+      "birth_date": "1988-08-31T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:13254",
+      "sport_key": "nfl",
+      "player_name": "Kareem Jackson",
+      "primary_position": "S",
+      "status": "Free Agent",
+      "guid": "8742ec8f-2ca8-7252-5ac9-e83940dd9a9b",
+      "birth_date": "1988-04-10T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:13493",
+      "sport_key": "nfl",
+      "player_name": "Al Woods",
+      "primary_position": "DT",
+      "status": "Free Agent",
+      "guid": "7169db64-6e42-d31e-1ac8-7a45c8dc8199",
+      "birth_date": "1987-03-25T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:13980",
+      "sport_key": "nfl",
+      "player_name": "Patrick Peterson",
+      "primary_position": "CB",
+      "status": "Inactive",
+      "guid": "8a6ed619-5ef4-88e7-b2b3-44938ef8591b",
+      "birth_date": "1990-07-11T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:13987",
+      "sport_key": "nfl",
+      "player_name": "Blaine Gabbert",
+      "primary_position": "QB",
+      "status": "Free Agent",
+      "guid": "a65a5384-5d9e-2ab3-518c-374ec13b8a9a",
+      "birth_date": "1989-10-15T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:14048",
+      "sport_key": "nfl",
+      "player_name": "Justin Houston",
+      "primary_position": "LB",
+      "status": "Free Agent",
+      "guid": "342a90ab-d14b-a481-e9d0-cee9a32c87d3",
+      "birth_date": "1989-01-21T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:14053",
+      "sport_key": "nfl",
+      "player_name": "Randall Cobb",
+      "primary_position": "WR",
+      "status": "Free Agent",
+      "guid": "725d4a18-cb7f-1c40-02e5-835c0a557e91",
+      "birth_date": "1990-08-22T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:14185",
+      "sport_key": "nfl",
+      "player_name": "Lawrence Guy",
+      "primary_position": "DT",
+      "status": "Free Agent",
+      "guid": "e8fd37bf-111a-99e6-2933-b03c3e5f474d",
+      "birth_date": "1990-03-17T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:14876",
+      "sport_key": "nfl",
+      "player_name": "Ryan Tannehill",
+      "primary_position": "QB",
+      "status": "Free Agent",
+      "guid": "2d6af5dc-b3d3-e2d4-cf72-27d4a8eb93cd",
+      "birth_date": "1988-07-27T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:14881",
+      "sport_key": "nfl",
+      "player_name": "Russell Wilson",
+      "primary_position": "QB",
+      "status": "Free Agent",
+      "guid": "f0610946-ceb6-9a99-3bcc-cf110b2078b5",
+      "birth_date": "1988-11-29T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:14941",
+      "sport_key": "nfl",
+      "player_name": "Fletcher Cox",
+      "primary_position": "DT",
+      "status": "Inactive",
+      "guid": "22a756f2-3df9-5d75-3457-138c15b28a75",
+      "birth_date": "1990-12-13T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:14942",
+      "sport_key": "nfl",
+      "player_name": "Stephon Gilmore",
+      "primary_position": "CB",
+      "status": "Inactive",
+      "guid": "ef077811-ba33-18df-c0e4-77f113450e0e",
+      "birth_date": "1990-09-19T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:14979",
+      "sport_key": "nfl",
+      "player_name": "Bobby Wagner",
+      "primary_position": "LB",
+      "status": "Free Agent",
+      "guid": "64bf5618-8d27-f5d5-aea5-d13547514fca",
+      "birth_date": "1990-06-27T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:14985",
+      "sport_key": "nfl",
+      "player_name": "Lavonte David",
+      "primary_position": "LB",
+      "status": "Inactive",
+      "guid": "98fee1af-807a-2d5a-c657-8641595f298d",
+      "birth_date": "1990-01-23T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:14993",
+      "sport_key": "nfl",
+      "player_name": "Greg Zuerlein",
+      "primary_position": "PK",
+      "status": "Free Agent",
+      "guid": "f70897fd-7dfa-01bc-6caf-166e058753e9",
+      "birth_date": "1987-12-27T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15072",
+      "sport_key": "nfl",
+      "player_name": "Marvin Jones Jr.",
+      "primary_position": "WR",
+      "status": "Free Agent",
+      "guid": "f277c07c-b42f-acd7-8508-e23ce3e738ad",
+      "birth_date": "1990-03-12T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15089",
+      "sport_key": "nfl",
+      "player_name": "Justin Bethel",
+      "primary_position": "CB",
+      "status": "Free Agent",
+      "guid": "25091a43-d1f7-c3ae-1904-c4ed6d3f6964",
+      "birth_date": "1990-06-17T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15153",
+      "sport_key": "nfl",
+      "player_name": "Johnny Hekker",
+      "primary_position": "P",
+      "status": "Free Agent",
+      "guid": "28db7ca1-af24-1fe8-9d94-14c2b4978d1d",
+      "birth_date": "1990-02-08T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15222",
+      "sport_key": "nfl",
+      "player_name": "Rodney McLeod Jr.",
+      "primary_position": "S",
+      "status": "Inactive",
+      "guid": "eec644ac-b98d-41cb-666b-5297df8fd412",
+      "birth_date": "1990-06-23T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15235",
+      "sport_key": "nfl",
+      "player_name": "Tashaun Gipson Sr.",
+      "primary_position": "S",
+      "status": "Free Agent",
+      "guid": "ac1126ad-b64e-c846-8870-bd708ba586f6",
+      "birth_date": "1990-08-07T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15379",
+      "sport_key": "nfl",
+      "player_name": "Charley Hughlett",
+      "primary_position": "LS",
+      "status": "Free Agent",
+      "guid": "389c4c81-2eed-ebf1-f8f6-433670734fc4",
+      "birth_date": "1990-05-16T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15478",
+      "sport_key": "nfl",
+      "player_name": "Brandon Bolden",
+      "primary_position": "RB",
+      "status": "Free Agent",
+      "guid": "247af8c0-aa5e-3463-247e-45725a5b5391",
+      "birth_date": "1990-01-26T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15795",
+      "sport_key": "nfl",
+      "player_name": "DeAndre Hopkins",
+      "primary_position": "WR",
+      "status": "Free Agent",
+      "guid": "2dd1bd22-50e8-1dcb-8039-c85885c17fab",
+      "birth_date": "1992-06-06T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15797",
+      "sport_key": "nfl",
+      "player_name": "Lane Johnson",
+      "primary_position": "OT",
+      "status": "Free Agent",
+      "guid": "2885a139-9b57-0709-3e30-b695de0dfb15",
+      "birth_date": "1990-05-08T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15807",
+      "sport_key": "nfl",
+      "player_name": "Cordarrelle Patterson",
+      "primary_position": "RB",
+      "status": "Free Agent",
+      "guid": "ac6ca96e-646e-6f9d-c7cd-cabc54fb7617",
+      "birth_date": "1991-03-17T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15839",
+      "sport_key": "nfl",
+      "player_name": "Marquise Goodwin",
+      "primary_position": "WR",
+      "status": "Free Agent",
+      "guid": "788be7f0-783c-ffa5-3791-e9787a8a58cd",
+      "birth_date": "1990-11-19T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15841",
+      "sport_key": "nfl",
+      "player_name": "Johnathan Hankins",
+      "primary_position": "DT",
+      "status": "Free Agent",
+      "guid": "cf23e6c6-f81e-8c06-b1fc-abb392b5625a",
+      "birth_date": "1992-03-30T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15851",
+      "sport_key": "nfl",
+      "player_name": "Tyrann Mathieu",
+      "primary_position": "S",
+      "status": "Inactive",
+      "guid": "1e492d51-d3bf-b765-6d38-6ec53d1043a5",
+      "birth_date": "1992-05-13T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15863",
+      "sport_key": "nfl",
+      "player_name": "Darius Slay",
+      "primary_position": "CB",
+      "status": "Inactive",
+      "guid": "c140911d-2389-b320-d8ee-845096659546",
+      "birth_date": "1991-01-01T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15880",
+      "sport_key": "nfl",
+      "player_name": "Robert Woods",
+      "primary_position": "WR",
+      "status": "Inactive",
+      "guid": "79d3c50c-7a9f-908c-b96f-062ac53ec7d4",
+      "birth_date": "1992-04-10T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15920",
+      "sport_key": "nfl",
+      "player_name": "Latavius Murray",
+      "primary_position": "WR",
+      "status": "Active",
+      "guid": "43d37aac-9f8a-ac21-88bf-9043336864ff",
+      "birth_date": "1990-01-18T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15960",
+      "sport_key": "nfl",
+      "player_name": "Micah Hyde",
+      "primary_position": "S",
+      "status": "Inactive",
+      "guid": "19111ecb-5b82-6644-14cb-268e04b8a669",
+      "birth_date": "1990-12-31T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15965",
+      "sport_key": "nfl",
+      "player_name": "Dustin Hopkins",
+      "primary_position": "PK",
+      "status": "Free Agent",
+      "guid": "31868d6f-9595-0e9b-5f7b-43322600b517",
+      "birth_date": "1990-10-01T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:15979",
+      "sport_key": "nfl",
+      "player_name": "Jordan Poyer",
+      "primary_position": "S",
+      "status": "Free Agent",
+      "guid": "3d6f36b4-29b7-50f3-bf5b-0f68fccdb369",
+      "birth_date": "1991-04-25T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16019",
+      "sport_key": "nfl",
+      "player_name": "William Gholston",
+      "primary_position": "DE",
+      "status": "Free Agent",
+      "guid": "8bacbd31-539b-3214-b1c5-9bb8b98e5345",
+      "birth_date": "1991-07-31T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16241",
+      "sport_key": "nfl",
+      "player_name": "Brad Wing",
+      "primary_position": "P",
+      "status": "Free Agent",
+      "guid": "f84e35c9-4d29-326f-00fd-6ce0c64da3a8",
+      "birth_date": "1991-01-27T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16377",
+      "sport_key": "nfl",
+      "player_name": "Mike Purcell",
+      "primary_position": "DT",
+      "status": "Free Agent",
+      "guid": "1217c118-f91a-d69a-f85e-4c6584e9e13a",
+      "birth_date": "1991-04-20T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16460",
+      "sport_key": "nfl",
+      "player_name": "Adam Thielen",
+      "primary_position": "WR",
+      "status": "Inactive",
+      "guid": "5adc61f3-6272-bb83-f2f5-97987ddf255f",
+      "birth_date": "1990-08-22T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16486",
+      "sport_key": "nfl",
+      "player_name": "Brett Maher",
+      "primary_position": "PK",
+      "status": "Free Agent",
+      "guid": "1a9c2e98-2b15-ddce-c861-41c276b6d3fb",
+      "birth_date": "1989-11-21T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16717",
+      "sport_key": "nfl",
+      "player_name": "Jimmie Ward",
+      "primary_position": "S",
+      "status": "Free Agent",
+      "guid": "254fc782-ec4f-1463-45af-75670711988a",
+      "birth_date": "1991-07-18T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16719",
+      "sport_key": "nfl",
+      "player_name": "Bradley Roby",
+      "primary_position": "CB",
+      "status": "Free Agent",
+      "guid": "c2c6563f-2f3d-79ce-a551-a486f5970a76",
+      "birth_date": "1992-05-01T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16720",
+      "sport_key": "nfl",
+      "player_name": "C.J. Mosley",
+      "primary_position": "LB",
+      "status": "Free Agent",
+      "guid": "2978e307-2dae-cd75-c7c3-45c076506186",
+      "birth_date": "1992-06-19T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16728",
+      "sport_key": "nfl",
+      "player_name": "Teddy Bridgewater",
+      "primary_position": "QB",
+      "status": "Inactive",
+      "guid": "4e962f52-92a9-5839-fa4f-f68ffbedc962",
+      "birth_date": "1992-11-10T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16731",
+      "sport_key": "nfl",
+      "player_name": "Brandin Cooks",
+      "primary_position": "WR",
+      "status": "Free Agent",
+      "guid": "e6108d57-ec3b-2e99-7260-781af58bb13c",
+      "birth_date": "1993-09-25T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16757",
+      "sport_key": "nfl",
+      "player_name": "Derek Carr",
+      "primary_position": "QB",
+      "status": "Inactive",
+      "guid": "50d25930-fd5f-311d-d932-13e5ab467ff7",
+      "birth_date": "1991-03-28T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16760",
+      "sport_key": "nfl",
+      "player_name": "Jimmy Garoppolo",
+      "primary_position": "QB",
+      "status": "Free Agent",
+      "guid": "1d58c054-8e0e-1f6e-7267-02ec9679f43f",
+      "birth_date": "1991-11-02T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16782",
+      "sport_key": "nfl",
+      "player_name": "Jerick McKinnon",
+      "primary_position": "RB",
+      "status": "Free Agent",
+      "guid": "56028404-7e40-ba85-fc4b-b35635f33c7d",
+      "birth_date": "1992-05-03T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16799",
+      "sport_key": "nfl",
+      "player_name": "Allen Robinson",
+      "primary_position": "WR",
+      "status": "Active",
+      "guid": "ac88c53f-f7ee-48ca-bb7a-e06a89ed6446",
+      "birth_date": "1993-08-24T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16813",
+      "sport_key": "nfl",
+      "player_name": "Logan Thomas",
+      "primary_position": "TE",
+      "status": "Active",
+      "guid": "107276cf-1865-c106-aa0c-0f12f8f99a82",
+      "birth_date": "1991-07-01T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16831",
+      "sport_key": "nfl",
+      "player_name": "Brent Urban",
+      "primary_position": "DE",
+      "status": "Free Agent",
+      "guid": "cb410f4a-b269-8466-2586-2a67f21b9521",
+      "birth_date": "1991-05-05T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:16967",
+      "sport_key": "nfl",
+      "player_name": "Shaquil Barrett",
+      "primary_position": "LB",
+      "status": "Free Agent",
+      "guid": "8ce9c242-2bf8-eb65-4101-c278e00b0d61",
+      "birth_date": "1992-11-17T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:17068",
+      "sport_key": "nfl",
+      "player_name": "Kerry Hyder Jr.",
+      "primary_position": "DE",
+      "status": "Free Agent",
+      "guid": "a167f86d-689d-d005-970a-2291e0ac3cac",
+      "birth_date": "1991-05-02T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:17258",
+      "sport_key": "nfl",
+      "player_name": "Willie Snead IV",
+      "primary_position": "WR",
+      "status": "Free Agent",
+      "guid": "948e2a8b-12dc-3ef4-e732-b6f1710af00c",
+      "birth_date": "1992-10-17T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:17315",
+      "sport_key": "nfl",
+      "player_name": "Keith Smith",
+      "primary_position": "FB",
+      "status": "Free Agent",
+      "guid": "cf0b229c-2fcd-a9ff-8a84-07bc44a9e2ac",
+      "birth_date": "1992-04-08T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:17359",
+      "sport_key": "nfl",
+      "player_name": "Damien Williams",
+      "primary_position": "RB",
+      "status": "Free Agent",
+      "guid": "9d01c5ed-50f8-7739-a848-dbfedaaaeb9b",
+      "birth_date": "1992-04-03T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:17404",
+      "sport_key": "nfl",
+      "player_name": "Matt Feiler",
+      "primary_position": "G",
+      "status": "Free Agent",
+      "guid": "519e60cc-929e-91bc-4e1c-a40241436062",
+      "birth_date": "1992-07-07T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:17447",
+      "sport_key": "nfl",
+      "player_name": "Denico Autry",
+      "primary_position": "DE",
+      "status": "Free Agent",
+      "guid": "eac3bad7-3523-2749-0abb-e146d0949b4f",
+      "birth_date": "1990-07-15T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:17474",
+      "sport_key": "nfl",
+      "player_name": "C.J. Goodwin",
+      "primary_position": "CB",
+      "status": "Free Agent",
+      "guid": "a7da222a-10ca-bbce-8517-aa723eb98f26",
+      "birth_date": "1990-02-04T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:17487",
+      "sport_key": "nfl",
+      "player_name": "Adrian Phillips",
+      "primary_position": "S",
+      "status": "Active",
+      "guid": "c0a38d01-e53c-4da6-a665-349c2d226b82",
+      "birth_date": "1992-03-28T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2317118",
+      "sport_key": "nfl",
+      "player_name": "Nick Williams",
+      "primary_position": "DT",
+      "status": "Free Agent",
+      "guid": "88c8ad9c-2c3d-ebe5-49a2-881977720f75",
+      "birth_date": "1990-02-21T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2468609",
+      "sport_key": "nfl",
+      "player_name": "Taysom Hill",
+      "primary_position": "QB",
+      "status": "Free Agent",
+      "guid": "b4348fe9-fd28-0531-ad90-dbc8d5e0d11e",
+      "birth_date": "1990-08-23T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2508256",
+      "sport_key": "nfl",
+      "player_name": "MyCole Pruitt",
+      "primary_position": "TE",
+      "status": "Free Agent",
+      "guid": "8826f449-ecc2-480c-d168-d74949fb2f16",
+      "birth_date": "1992-03-24T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2512504",
+      "sport_key": "nfl",
+      "player_name": "Cameron Erving",
+      "primary_position": "OT",
+      "status": "Free Agent",
+      "guid": "e15b10ab-477f-8be8-95a2-0ccf23b0eed2",
+      "birth_date": "1992-08-23T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2514206",
+      "sport_key": "nfl",
+      "player_name": "Blake Bell",
+      "primary_position": "TE",
+      "status": "Free Agent",
+      "guid": "a8a6e915-ae11-a27a-f8f2-51d4fc70a109",
+      "birth_date": "1991-08-07T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2514270",
+      "sport_key": "nfl",
+      "player_name": "Jordan Hicks",
+      "primary_position": "LB",
+      "status": "Inactive",
+      "guid": "e03a085b-190b-79ad-984a-978351e9b733",
+      "birth_date": "1992-06-27T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2519038",
+      "sport_key": "nfl",
+      "player_name": "Dean Marlowe",
+      "primary_position": "S",
+      "status": "Free Agent",
+      "guid": "4e563fb5-9ede-5e04-e6e4-ba0c1ef2d3ce",
+      "birth_date": "1992-07-25T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2525933",
+      "sport_key": "nfl",
+      "player_name": "Troy Hill",
+      "primary_position": "CB",
+      "status": "Free Agent",
+      "guid": "7c60975d-999c-e1e7-17e8-1e6a7d5049ea",
+      "birth_date": "1991-08-29T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2566034",
+      "sport_key": "nfl",
+      "player_name": "DeAndre Houston-Carson",
+      "primary_position": "S",
+      "status": "Free Agent",
+      "guid": "244dd44a-68e8-055b-beb1-d35de0900b7f",
+      "birth_date": "1993-04-13T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2572841",
+      "sport_key": "nfl",
+      "player_name": "James Bradberry IV",
+      "primary_position": "CB",
+      "status": "Free Agent",
+      "guid": "30b89f8c-2d43-e695-d030-b778b8b9c2fa",
+      "birth_date": "1993-08-04T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2574576",
+      "sport_key": "nfl",
+      "player_name": "C.J. Uzomah",
+      "primary_position": "TE",
+      "status": "Free Agent",
+      "guid": "0822576e-a010-420a-c92b-c0a4cad88072",
+      "birth_date": "1993-01-14T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2574582",
+      "sport_key": "nfl",
+      "player_name": "Angelo Blackson",
+      "primary_position": "DE",
+      "status": "Free Agent",
+      "guid": "9c8bf5b9-2ac0-0af7-ff9b-7085885d9d41",
+      "birth_date": "1992-11-14T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2574808",
+      "sport_key": "nfl",
+      "player_name": "Robbie Chosen",
+      "primary_position": "WR",
+      "status": "Free Agent",
+      "guid": "abea64c1-4169-f396-0eae-fc3e93afeee6",
+      "birth_date": "1993-05-09T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2575606",
+      "sport_key": "nfl",
+      "player_name": "Bobby McCain",
+      "primary_position": "S",
+      "status": "Free Agent",
+      "guid": "ecacd8d2-5236-4959-6c67-c39494b0d794",
+      "birth_date": "1993-08-18T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2576242",
+      "sport_key": "nfl",
+      "player_name": "Frank Clark",
+      "primary_position": "LB",
+      "status": "Free Agent",
+      "guid": "340f99f7-37d6-d8a0-ed1d-02b82bdef3da",
+      "birth_date": "1993-06-17T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2576414",
+      "sport_key": "nfl",
+      "player_name": "Raheem Mostert",
+      "primary_position": "RB",
+      "status": "Free Agent",
+      "guid": "db6d8beb-f361-7e81-0078-b10f1f6d4e69",
+      "birth_date": "1992-04-09T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2576434",
+      "sport_key": "nfl",
+      "player_name": "Melvin Gordon III",
+      "primary_position": "RB",
+      "status": "Free Agent",
+      "guid": "0f179bd8-b6ce-bd97-9257-48c7b6f8fe6a",
+      "birth_date": "1993-04-13T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2576508",
+      "sport_key": "nfl",
+      "player_name": "DeShawn Williams",
+      "primary_position": "DT",
+      "status": "Free Agent",
+      "guid": "2ce322b5-d182-75bf-a464-918592799665",
+      "birth_date": "1992-12-29T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2576623",
+      "sport_key": "nfl",
+      "player_name": "DeVante Parker",
+      "primary_position": "WR",
+      "status": "Inactive",
+      "guid": "662c0163-c988-b5d7-53ec-8ae7206dc8e0",
+      "birth_date": "1993-01-20T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2576716",
+      "sport_key": "nfl",
+      "player_name": "Jamison Crowder",
+      "primary_position": "WR",
+      "status": "Free Agent",
+      "guid": "cef1f400-0f70-752b-c3d4-ea4cc9eb8171",
+      "birth_date": "1993-06-17T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2577078",
+      "sport_key": "nfl",
+      "player_name": "Quinton Jefferson",
+      "primary_position": "DT",
+      "status": "Active",
+      "guid": "bfb6239d-b438-def5-dc5c-9c35fe25aba3",
+      "birth_date": "1993-03-31T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2577134",
+      "sport_key": "nfl",
+      "player_name": "Ty Montgomery II",
+      "primary_position": "WR",
+      "status": "Free Agent",
+      "guid": "5825bc32-d820-60af-c308-36c9c580ac1d",
+      "birth_date": "1993-01-22T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2577327",
+      "sport_key": "nfl",
+      "player_name": "Tyler Lockett",
+      "primary_position": "WR",
+      "status": "Free Agent",
+      "guid": "a8cf5c88-bce4-87e9-fbba-dadbfbb19981",
+      "birth_date": "1992-09-28T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2577446",
+      "sport_key": "nfl",
+      "player_name": "Preston Smith",
+      "primary_position": "LB",
+      "status": "Free Agent",
+      "guid": "275d514e-7d1d-e60d-ab2e-21b3b9abf394",
+      "birth_date": "1992-11-17T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2577466",
+      "sport_key": "nfl",
+      "player_name": "Jordan Phillips",
+      "primary_position": "DT",
+      "status": "Free Agent",
+      "guid": "ee9ad8d7-97e4-24e7-4067-37ce7646bfd0",
+      "birth_date": "1992-09-21T07:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2577553",
+      "sport_key": "nfl",
+      "player_name": "Quandre Diggs",
+      "primary_position": "S",
+      "status": "Free Agent",
+      "guid": "11e5c1fd-e85d-9d58-130d-028fefe47cd6",
+      "birth_date": "1993-01-22T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2577637",
+      "sport_key": "nfl",
+      "player_name": "Sam Eguavoen",
+      "primary_position": "LB",
+      "status": "Free Agent",
+      "guid": "695fb1a4-3fca-cd05-f2e1-e650dd1e94d8",
+      "birth_date": "1993-02-22T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2578378",
+      "sport_key": "nfl",
+      "player_name": "Marcus Peters",
+      "primary_position": "CB",
+      "status": "Free Agent",
+      "guid": "48a6516d-a31d-cec1-2773-9ffa92432b2d",
+      "birth_date": "1993-01-09T08:00Z",
+      "college": null
+    },
+    {
+      "espn_player_id": "nfl:2579840",
+      "sport_key": "nfl",
+      "player_name": "Matthias Farley",
+      "primary_position": "S",
+      "status": "Free Agent",
+      "guid": "25f00a10-f1c3-8fc5-1eb0-a37893164591",
+      "birth_date": "1992-07-15T07:00Z",
+      "college": null
+    }
+  ]
+}
